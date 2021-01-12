@@ -45,3 +45,6 @@ Export as targa (origin = bottom left) BLE compression.
 
 ### Settings to bake tangent space normal maps:
 Swizzle R, G, B = -X, -Y, Z
+
+## Ambient occlusion maps
+No special thing here. Use image without alpha channel and set image mode to grayscale (with gimp)
